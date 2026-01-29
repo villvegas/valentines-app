@@ -1,0 +1,7 @@
+{
+  "name": "Eterna - San Valentín Live",
+  "description": "Una experiencia de lujo minimalista para capturar y mejorar fotos de parejas en vivo durante el show del 14 de febrero, utilizando IA para corregir iluminación y resolución.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
